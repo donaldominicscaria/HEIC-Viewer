@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+# Virtual environment
+.venv/
+venv/
+env/
+# IDE
+.vscode/
+# PyInstaller
+build/
+dist/
+*.spec
+# Temporary files
+_thumbnail.jpg
+_main_image.png
+*.tmp
+# OS files
+.DS_Store
+Thumbs.dbgit init
